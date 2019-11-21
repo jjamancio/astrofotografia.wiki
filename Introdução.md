@@ -14,3 +14,7 @@ Este trabalho está licenciado sob a General Public License v3.0.
 
 Não existe uma maneira certa ou errada de usar o conteúdo deste material. Você poderia seguir como um roteiro independente, usando os seus equipamentos e experimentações, ou você pode se reunir com colegas e compartilhar a experiência.
 Se você tiver interesse de participar de um clube de astronomia regional, utilize o guia de clubes de astronomia para encontrar o mais próximo de sua localidade.
+
+## Por onde começar?
+
+Esse material é dividido em áreas da astrofotografia. Se você não possui experiência ou mesmo nunca ouviu falar sobre o assunto, recomendamos fortemente que comece pelos tópicos introdutórios.
